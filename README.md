@@ -4,7 +4,7 @@
 
 ## Overview
 
-ALFABACK combines a TradeZella-style futures trading journal, automated broker PDF/CSV trade importing, prop-firm evaluation rule tracking, and a multi-chart tick-by-tick futures replay simulator into a single fast, login-free web and Windows Electron desktop application. All trade logs, journals, playbooks, notes, and replay sessions persist locally in the browser (`localStorage`) with full JSON backup and restore.
+ALFABACK combines a futures trading journal, automated broker PDF/CSV trade importing, prop-firm evaluation rule tracking, and a multi-chart tick-by-tick futures replay simulator into a single fast, login-free web and Windows Electron desktop application. All trade logs, journals, playbooks, notes, and replay sessions persist locally in the browser (`localStorage`) with full JSON backup and restore.
 
 ## Screenshots
 
